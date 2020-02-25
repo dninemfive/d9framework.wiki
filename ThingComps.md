@@ -11,5 +11,11 @@ Because it caches the `HashOffset()`, it's a lot faster than calling that method
 ## CompSelfRepair
 A basic example implementing `CompWithCheapHashInterval`. Repairs the parent `Thing` with the specified tick delay.
 
+### XML Fields
+`<TicksPerRepair/>`: The number of ticks between each repair pulse. Specifically, when `TicksAbs` mod `TicksPerRepair` is 0, the parent item's HP will increase by 1.
+
 ## CompValidator
 A comp which checks the parent `Building` against its `PlaceWorker`s and destroys or minifies it if in an invalid location. An example use case is alongside `PlaceWorker_RoofHanger`, to remove the RoofHanger if its location is no longer roofed.
+
+### XML Fields
+`<tickInterval/>`: The interval at which the parent's location will be validated.
