@@ -9,3 +9,8 @@ Allows modders to easily add custom trade beacons by extending `D9Framework.Buil
 
 ## CompFromStuff
 Allows modders to make Stuff which applies comps to any Things made with that Stuff. An example implementation is creating a self-repairing material using `CompSelfRepair`. 
+
+Simply apply the `CompsToAddWhenStuff` ModExtension to any Stuff.
+
+### XML Fields
+`<comps/>`: A list of `CompProperties`, which will be instantiated as if included in the parent `Thing`'s def. 
