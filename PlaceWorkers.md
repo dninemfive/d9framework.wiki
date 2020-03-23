@@ -1,5 +1,5 @@
 # Overview
-`PlaceWorker`s can be applied to buildings to impose specific requirements on where they can be placed. If used with this mod's `CompValidator`, they can also be used to destroy or minify any building which no longer fits these requirements.
+`PlaceWorker`s can be applied to buildings to impose specific requirements on where they can be placed. If used with this mod's [`CompValidator`](https://github.com/dninemfive/d9framework/wiki/ThingComps#CompValidator), they can also be used to destroy or minify any building which no longer fits these requirements.
 
 ## PlaceWorker_AgainstWall
 Requires that the building be placed adjacent to and facing away from a wall.
