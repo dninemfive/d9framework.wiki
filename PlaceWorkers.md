@@ -5,6 +5,8 @@
 Requires that the building be placed adjacent to and facing away from a wall.
 
 ## PlaceWorker_OnWall
+_Note: Due to a vanilla bug, this PlaceWorker does not work. More investigation needed to resolve._
+
 Requires that the building be placed on a wall and not on top of another instance of the same object facing in the same direction.
 
 ## PlaceWorker_Roofed
