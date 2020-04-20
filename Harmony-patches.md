@@ -16,4 +16,4 @@ Fixes the bug where vanilla is incapable of returning 100% of items when deconst
 Allows modders to easily add custom trade beacons by extending `D9Framework.Building_CustomTradeBeacon`. Simply implement `TradeableCells()` and you're good to go!
 
 ## ForceAllowPlaceOver Fix
-Supposed to fix a vanilla bug which prevents PlaceWorkers from allowing things to be placed on top of walls. Specifically, it removes a check that the existing Thing is a steam geyser. Although the patch is successfully applied, game behavior does not appear to change; the patch is enabled by default to test in a variety of environments.
+Supposed to fix a vanilla bug which prevents PlaceWorkers from allowing things to be placed on top of walls. Specifically, it always allows buildings to be placed if one of their `placeWorkers`' `ForceAllowPlaceOver()` methods returns `true`.
