@@ -9,9 +9,9 @@ Requires that the building be placed on a wall and not on top of another instanc
 
 Note: May require some or all of the following settings, pending testing:
 
-`fillPercent` less than 1
+- `fillPercent` less than 1
 
-`building/isEdifice` false
+- `building/isEdifice` false
 
 ## PlaceWorker_Roofed
 Requires that the building be placed under a roof.
