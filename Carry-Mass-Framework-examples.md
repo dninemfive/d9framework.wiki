@@ -43,19 +43,19 @@
     <label>real powered armor (demo object)</label>
   <description>A suit of powered armor that doesn't encumber the user and can help carry heavy objects.</description>
     <statBases>
-      <! -
+      <!--
         Items can override the GearMass stat with an explicit value 
         instead of having it derive from the Mass stat
-      - >
+      -->
       <GearMass>0</GearMass>
-      <! -
+      <!--
         An item with the CarryMassOffset stat will increase
         the CarryMass stat of the Pawn wearing the item.
         
         This could be used for e.g. powered armor or exoskeletons 
         that when being worn increase the maxium mass a Pawn
         can carry (both in inventory and worn/equipped).
-      - >
+      -->
       <CarryMassOffset>50</CarryMassOffset>
     </statBases>
     <apparel>
