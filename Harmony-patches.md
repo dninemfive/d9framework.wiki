@@ -21,4 +21,4 @@ Supposed to fix a vanilla bug which prevents PlaceWorkers from allowing things t
 ## Carry Mass Framework
 _Generously contributed by [ElminsterAU](https://github.com/ElminsterAU)._
 
-Provides a framework for modifying the mass a pawn can carry and the mass different items have depending if they are carried as gear or inventory. For more details see the [stats page](https://github.com/dninemfive/d9framework/wiki/Stats#Carry Mass Framework) and the [example page]().
+Provides a framework for modifying the mass a pawn can carry and the mass different items have depending if they are carried as gear or inventory. For more details see the [stats page](https://github.com/dninemfive/d9framework/wiki/Stats#carry-mass-framework) and the [example page]().
