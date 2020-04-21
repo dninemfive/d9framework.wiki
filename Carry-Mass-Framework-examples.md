@@ -64,4 +64,5 @@
         <li>RoyalCombatGear</li>
       </tags>
     </apparel>
-</ThingDef>```
+</ThingDef>
+```
