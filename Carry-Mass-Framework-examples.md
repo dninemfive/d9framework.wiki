@@ -1,3 +1,6 @@
+Below are two demo items that show what can be done using the new [Stats](https://github.com/dninemfive/d9framework/wiki/Stats#carry-mass-framework) from [Carry Mass Framework](https://github.com/dninemfive/d9framework/wiki/Harmony-patches#carry-mass-framework) to affect carry mass behaviour.
+
+
 ```xml
 <ThingDef ParentName="ApparelBase">
     <defName>Apparel_BeltOfHolding</defName>
