@@ -1,0 +1,3 @@
+```xml
+<node>test</node>
+```
