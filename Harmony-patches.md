@@ -17,3 +17,8 @@ Allows modders to easily add custom trade beacons by extending `D9Framework.Buil
 
 ## ForceAllowPlaceOver Fix
 Supposed to fix a vanilla bug which prevents PlaceWorkers from allowing things to be placed on top of walls. Specifically, it always allows buildings to be placed if one of their `placeWorkers`' `ForceAllowPlaceOver()` methods returns `true`.
+
+## Carry Mass Framework
+_Generously contributed by [ElminsterAU](https://github.com/ElminsterAU)._
+
+Provides a framework for modifying the mass a pawn can carry and the mass different items have depending if they are carried as gear or inventory. For more details see the [stats page]() and the [example page]().
