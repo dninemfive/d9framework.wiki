@@ -1,1 +1,1 @@
-Welcome to the wiki for D9 Framework! Everything should hopefully be easily found in the sidebar. If you have any questions, don't hesitate to contact me on the Rimworld discord. 
+Welcome to the wiki for D9 Framework! Everything should hopefully be easily found in the sidebar. If you have any questions, don't hesitate to contact me on the [Rimworld discord](https://discord.gg/rimworld). 
