@@ -13,6 +13,8 @@ Simply apply the `CompsToAddWhenStuff` ModExtension to any Stuff.
 Fixes the bug where vanilla is incapable of returning 100% of items when deconstructing a building, even if the building is set to return 100%.
 
 ## Orbital Trade Hook
+_Thanks to [lbmaian](https://github.com/lbmaian) for the new, more elegant, implementation._
+
 Allows modders to easily add custom trade beacons by extending `D9Framework.Building_CustomTradeBeacon`. Simply implement `TradeableCells()` and you're good to go!
 
 ## Carry Mass Framework
