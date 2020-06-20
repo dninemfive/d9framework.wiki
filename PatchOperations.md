@@ -2,7 +2,6 @@
 Additional PatchOperations to use when working with xpath.
 
 ## PatchOperationFindPackage
-[<sup>_source_</sup>](https://github.com/dninemfive/d9framework/blob/master/Source/D9Framework/PatchOperations/PatchOperationFindPackage.cs)
 
 Applies `match` if any mod or expansion with one of the `packageIds` is located, or applies `nomatch` otherwise. Either can be safely left blank.
 
