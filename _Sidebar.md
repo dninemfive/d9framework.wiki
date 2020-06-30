@@ -6,6 +6,7 @@
   - [Carry Mass Framework](https://github.com/dninemfive/d9framework/wiki/Harmony-patches#carry-mass-framework)
 - [PatchOperations](https://github.com/dninemfive/d9framework/wiki/PatchOperations)
   - [FindPackage](https://github.com/dninemfive/d9framework/wiki/PatchOperations#patchoperationfindpackage)
+  - [RoyaltyInstalled](https://github.com/dninemfive/d9framework/wiki/PatchOperations#patchoperationroyaltyinstalled)
 - [PlaceWorkers](https://github.com/dninemfive/d9framework/wiki/PlaceWorkers)
   - [Wall](https://github.com/dninemfive/d9framework/wiki/PlaceWorkers#placeworker_againstwall)
   - [Roof](https://github.com/dninemfive/d9framework/wiki/PlaceWorkers#placeworker_roofed)
