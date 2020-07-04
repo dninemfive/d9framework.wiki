@@ -10,7 +10,7 @@ Example:
     <modExtensions>
         <li Class="D9Framework.CompsToAddWhenStuff">
             <comps>
-                <li Class="D9Framework.CompSelfRepair">
+                <li Class="D9Framework.CompProperties_SelfRepair">
                     <tickInterval>250</tickInterval>
                 </li>
             </comps>
@@ -19,4 +19,12 @@ Example:
 </ThingDef>
 ```
 
-## 
+## `CompsToAddWhenStuff`
+If the [CompFromStuff](https://github.com/dninemfive/d9framework/wiki/Harmony-patches#compfromstuff) patch is enabled, adds the specified comps to any `ThingWithComps` created with the parent `ThingDef` as a stuff.
+
+*Note: many `Thing`s are set to never tick by default. You may need to change their `tickerType` to make certain comps work.*
+
+### XML Fields
+`<comps/>`: A list of `CompProperties`, which will be instantiated as if included in the target `Thing`'s def. 
+
+## `
