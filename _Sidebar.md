@@ -20,4 +20,5 @@
   - [Validator](https://github.com/dninemfive/d9framework/wiki/ThingComps#compvalidator)
 - [Miscellaneous](https://github.com/dninemfive/d9framework/wiki/Miscellaneous)
   - [Ranged Shield Belt](https://github.com/dninemfive/d9framework/wiki/Miscellaneous#rangedshieldbelt)
+  - [IngredientValueGetter_Mass](https://github.com/dninemfive/d9framework/wiki/Miscellaneous#ingredientvaluegetter_mass)
 - [Carry Mass Framework examples](https://github.com/dninemfive/d9framework/wiki/Carry-Mass-Framework-examples)
