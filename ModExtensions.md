@@ -27,4 +27,11 @@ If the [CompFromStuff](https://github.com/dninemfive/d9framework/wiki/Harmony-pa
 ### XML Fields
 `<comps/>`: A list of `CompProperties`, which will be instantiated as if included in the target `Thing`'s def. 
 
-## 
+## UseNegativeFertility
+If the [Negative Fertility Patch](https://github.com/dninemfive/d9framework/wiki/Harmony-patches#negative-fertility-patch) is enabled, causes the parent `Plant` to grow at a rate inversely, rather than directly, proportional to the fertility of the terrain it is grown in.
+
+The effective fertility of a tile is the fertility of the most fertile natural terrain minus the fertility of the current terrain.
+
+### XML Fields
+`<minFertility/>` (default: 0.05): the minimum possible effective fertility. 
+`<maxFertility/>` (default: 1.4): the maximum possible effective fertility.
