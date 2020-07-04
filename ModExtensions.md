@@ -19,7 +19,7 @@ Example:
 </ThingDef>
 ```
 
-## `CompsToAddWhenStuff`
+## CompsToAddWhenStuff
 If the [CompFromStuff](https://github.com/dninemfive/d9framework/wiki/Harmony-patches#compfromstuff) patch is enabled, adds the specified comps to any `ThingWithComps` created with the parent `ThingDef` as a stuff.
 
 *Note: many `Thing`s are set to never tick by default. You may need to change their `tickerType` to make certain comps work.*
@@ -27,4 +27,4 @@ If the [CompFromStuff](https://github.com/dninemfive/d9framework/wiki/Harmony-pa
 ### XML Fields
 `<comps/>`: A list of `CompProperties`, which will be instantiated as if included in the target `Thing`'s def. 
 
-## `
+## 
