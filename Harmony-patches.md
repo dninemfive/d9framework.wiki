@@ -21,4 +21,4 @@ Provides a framework for modifying the mass a pawn can carry and the mass differ
 
 ## Negative Fertility Patch
 
-Allows modders to use the [`UseNegativeFertility`]() ModExtension to create plants which grow faster on poorer soil.
+Allows modders to use the [`UseNegativeFertility`](https://github.com/dninemfive/d9framework/wiki/ModExtensions#usenegativefertility) ModExtension to create plants which grow faster on poorer soil.
