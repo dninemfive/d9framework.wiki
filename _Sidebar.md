@@ -4,6 +4,7 @@
   - [Deconstruct Return Fix](https://github.com/dninemfive/d9framework/wiki/Harmony-patches#deconstruct-return-fix)
   - [Orbital Trade Hook](https://github.com/dninemfive/d9framework/wiki/Harmony-patches#orbital-trade-hook)
   - [Carry Mass Framework](https://github.com/dninemfive/d9framework/wiki/Harmony-patches#carry-mass-framework)
+  - [Negative Fertility](https://github.com/dninemfive/d9framework/wiki/Harmony-patches#negative-fertility-patch)
 - [ModExtensions](https://github.com/dninemfive/d9framework/wiki/ModExtensions)
   - [CompsToAddWhenStuff](https://github.com/dninemfive/d9framework/wiki/ModExtensions#compstoaddwhenstuff)
   - [UseNegativeFertility](https://github.com/dninemfive/d9framework/wiki/ModExtensions#usenegativefertility)
