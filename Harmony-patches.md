@@ -1,7 +1,7 @@
 # Overview
 My Harmony patches are useful hooks designed to extend certain methods without needing further patching of the same method. Each can be individually disabled in the mod settings if you enable debug mode. 
 
-## CompFromStuff <sup>[source](https://github.com/dninemfive/d9framework/blob/master/Source/D9Framework/Harmony/CompFromStuff/CompFromStuff.cs)</sup>
+## CompFromStuff <sup><sup>[source](https://github.com/dninemfive/d9framework/blob/master/Source/D9Framework/Harmony/CompFromStuff/CompFromStuff.cs)</sup></sup>
 Allows modders to make Stuff which applies comps to any Things made with that Stuff. An example implementation is creating a self-repairing material using `CompSelfRepair`. 
 
 Simply apply the [`CompsToAddWhenStuff`](https://github.com/dninemfive/d9framework/wiki/ModExtensions#compstoaddwhenstuff) ModExtension to any Stuff.
