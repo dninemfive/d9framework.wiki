@@ -1,4 +1,4 @@
-Welcome to the wiki for D9 Framework! Everything should hopefully be easily found in the sidebar. If you have any questions, don't hesitate to contact me on the [Rimworld discord](https://discord.gg/rimworld). 
+Welcome to the wiki for D9 Framework! Every feature in the latest release version can be found in the sidebar. If you have any questions, don't hesitate to contact me on the [Rimworld discord](https://discord.gg/rimworld). 
 
 # For Modders
 To use features of this mod, simply load it before your own mod; users will need to do so as well. 
