@@ -3,7 +3,7 @@ Welcome to the wiki for D9 Framework! Everything should hopefully be easily foun
 # For Modders
 To use features of this mod, simply load it before your own mod; users will need to do so as well. 
 
-## In Game
+## In-Game
 To help them out, you can add these lines to your `About.xml`:
 ```xml
 <loadAfter>
