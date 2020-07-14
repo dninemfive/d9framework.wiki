@@ -26,9 +26,7 @@ To make sure people have D9 Framework before subscribing to your mod, do the fol
 1. Subscribe to or favorite D9 Framework [on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2037445541).
 
 2. After uploading, go to the "Add/Remove Required Items" screen on your mod's page.
-<p align="center">
 ![Go to "Add/Remove Required Items" (in the red box)](https://i.imgur.com/JvVNhFI.png)
-</p>
 
 3. Select D9 Framework from either the "Items in your Favorites" or "Subscribed Items" tabs and then click "Save and Continue". 
 ![Select D9 Framework from either of the two tabs on the right.](https://i.imgur.com/Wmdmc5B.png)
