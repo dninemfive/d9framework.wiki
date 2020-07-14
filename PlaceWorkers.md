@@ -17,4 +17,4 @@ Note: May require some or all of the following settings, pending testing:
 Requires that the building be placed under a roof.
 
 ## PlaceWorker_RoofHanger
-Requires that the building be placed under a roof and not on top of anything which would block the roof. Also disallows placement if placed in the same region as another RoofHanger.
+Requires that the building be placed under a roof and not on top of anything which would block the roof. Also disallows placement if it would overlap another RoofHanger.
