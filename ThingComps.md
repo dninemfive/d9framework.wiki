@@ -3,6 +3,7 @@
 
 ## CompWithCheapHashInterval
 <sup>*Added in 0.0.1*</sup>
+
 An implementation of a `ThingComp` with tick distribution.
 
 When you use the `Rare` tickerType, everything with that tickerType ticks at the same time, every 250 ticks. While these reduce lag on net, they can generate spikes and/or microstuttering. Using an offset based on the parent `Thing`'s hash, however, `CompWithCheapHashInterval` spreads that lag around, resulting in a smoother experience. 
@@ -11,6 +12,7 @@ Because it caches the `HashOffset()`, it's a lot faster than calling that method
 
 ## CompSelfRepair
 <sup>*Added in 0.0.1*</sup>
+
 A basic example implementing `CompWithCheapHashInterval`. Repairs the parent `Thing` with the specified tick delay.
 
 ### XML Fields
@@ -18,6 +20,7 @@ A basic example implementing `CompWithCheapHashInterval`. Repairs the parent `Th
 
 ## CompValidator
 <sup>*Added in 0.0.1*</sup>
+
 A comp which checks the parent `Building` against its `PlaceWorker`s and destroys or minifies it if in an invalid location. An example use case is alongside `PlaceWorker_RoofHanger`, to remove the RoofHanger if its location is no longer roofed.
 
 ### XML Fields
