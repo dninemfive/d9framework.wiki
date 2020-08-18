@@ -2,7 +2,7 @@
 `ThingComp`s are extensions you can add to `ThingDef`s, as long as their class is `ThingWithComps` or a derivative thereof (for example, `Apparel`). D9 Framework adds a few comps, as well as a method to add Stuff which apply comps to Things made from that Stuff.
 
 ## CompWithCheapHashInterval
-<sup>*Added in 0.0.1*</sup>
+<sup>*Added in 0.0.1* • *[source](https://github.com/dninemfive/d9framework/blob/master/Source/D9Framework/Comps/CompWithCheapHashInterval.cs)*</sup>
 
 An implementation of a `ThingComp` with tick distribution.
 
