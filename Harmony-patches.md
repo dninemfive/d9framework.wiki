@@ -11,6 +11,8 @@ Simply apply the [`CompsToAddWhenStuff`](https://github.com/dninemfive/d9framewo
 ## Deconstruct Return Fix
 <sup>*Added in 0.0.1* • *[source](https://github.com/dninemfive/d9framework/blob/master/Source/D9Framework/Harmony/DeconstructReturnFix.cs)*</sup>
 
+***REMOVED** in 1.3.2, as this change was integrated into vanilla as of RimWorld version 1.2.*
+
 Fixes the bug where vanilla is incapable of returning 100% of items when deconstructing a building, even if the building is set to return 100%.
 
 ## Orbital Trade Hook
